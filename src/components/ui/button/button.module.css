@@ -1,0 +1,132 @@
+.button {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font-family: var(--font-family-base);
+  height: 56px;
+  outline: none;
+  padding: 0;
+  position: relative;
+  width: 168px;
+}
+
+.small {
+  width: 56px;
+}
+
+.shadowLayer {
+  background: var(--slate-900);
+  border: 2px solid var(--slate-900);
+  border-radius: 24px;
+  inset: 4px 0 0 4px;
+  position: absolute;
+}
+
+.faceLayer {
+  border: 2px solid var(--slate-900);
+  border-radius: 24px;
+  inset: 0 4px 4px 0;
+  position: absolute;
+}
+
+.content {
+  align-items: center;
+  display: inline-flex;
+  font-size: 16px;
+  font-weight: var(--font-weight-bold);
+  gap: 4px;
+  left: calc(50% - 2px);
+  line-height: normal;
+  position: absolute;
+  top: calc(50% - 2px);
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+
+.icon {
+  align-items: center;
+  display: inline-flex;
+  height: 16px;
+  justify-content: center;
+  width: 16px;
+}
+
+.icon img {
+  display: block;
+}
+
+.iconX {
+  gap: 0;
+  position: relative;
+}
+
+.iconX img:first-child {
+  left: 0;
+  position: absolute;
+  top: 4px;
+}
+
+.iconX img:last-child {
+  left: 8px;
+  position: absolute;
+  top: 4px;
+  transform: rotate(180deg) scaleY(-1);
+  transform-origin: center;
+}
+
+.button:hover .faceLayer {
+  filter: brightness(0.98);
+}
+
+.button:active .faceLayer {
+  transform: translate(1px, 1px);
+}
+
+.button:focus-visible {
+  border-radius: 28px;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--violet-600) 45%, white 55%);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.iconButton {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  height: 64px;
+  justify-content: center;
+  outline: none;
+  padding: 0;
+  position: relative;
+  width: 64px;
+}
+
+.iconButtonFace {
+  border-radius: 999px;
+  inset: 0;
+  position: absolute;
+}
+
+.iconButtonContent {
+  align-items: center;
+  display: inline-flex;
+  height: 24px;
+  justify-content: center;
+  position: relative;
+  width: 24px;
+}
+
+.iconButton:focus-visible {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--violet-600) 45%, white 55%);
+}
+
+.iconButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

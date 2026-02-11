@@ -1,0 +1,17 @@
+export const FIGMA_IMAGE_ASSETS = {
+  logoShape: "/assets/figma-image/316784443133163dbb85bb1a272219612eadf434.svg",
+  logoTextTail: "/assets/figma-image/b588eea697bb064b777e041e088dc171aefa521c.svg",
+  checkCircleDefault: "/assets/figma-image/5a557ec6a9ece379df74ddf4b9af62f532e8c811.svg",
+  checkCircleActive: "/assets/figma-image/72a2ed2c7a6d2c1780978c9229e6875ce2109409.svg",
+  checkMark: "/assets/figma-image/2c72216300fe0a83e1e27ccbb9217806a91d3c22.svg",
+  emptyTodo: "/assets/figma-image/dc30ded42ee5e22380339dff2b0588280683f5b0.svg",
+  emptyDone: "/assets/figma-image/082e32f5da38115c9ef4bc3ea97b45c92e3302ee.svg",
+  detailImagePlaceholder: "/assets/figma-image/18ea32233a3da370cf7a840099700a7d82ba403b.svg",
+  detailImageActive: "/assets/figma-image/ebc4a33b3c647a435908fd0f02dff0d90690142c.png",
+  detailMemoLinesDesktopDefault: "/assets/figma-image/ce92437f4be727a57e7a4c45c4040b03b902e9a1.svg",
+  detailMemoLinesDesktop: "/assets/figma-image/149546af5ef3ddf25ed9be13f37f95f4639c913c.svg",
+  detailMemoLinesTablet: "/assets/figma-image/a46d980499100628fd381a314a8b373772ba278c.svg",
+  detailMemoLinesMobile: "/assets/figma-image/a1d9635fb80d191d3523c90d878c41ea38e190ea.svg",
+  detailEditFabBg: "/assets/figma-image/d32680d7f7c60c2a3a230e1ad33854b58841e649.svg",
+  detailEditFabIcon: "/assets/figma-image/49eb580ec5ece9077820ac5dbe52b2b0967fda24.svg",
+} as const;

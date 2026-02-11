@@ -1,0 +1,197 @@
+﻿.section {
+  margin: 0 auto;
+  max-width: 1200px;
+  padding: 24px 0 64px;
+}
+
+.checkItem {
+  margin: 0 auto;
+  width: 996px;
+}
+
+.content {
+  column-gap: 25px;
+  display: grid;
+  grid-template-columns: 384px 589px;
+  margin-top: 24px;
+  padding: 0 102px;
+}
+
+.mediaCard {
+  align-items: center;
+  background: var(--slate-50, #f8fafc);
+  border: 2px dashed var(--slate-300);
+  border-radius: 24px;
+  display: flex;
+  height: 311px;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  width: 384px;
+}
+
+.mediaImage {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.placeholder {
+  display: block;
+}
+
+.editFab {
+  inset: auto 16px 16px auto;
+  position: absolute;
+}
+
+.fileInput {
+  display: none;
+}
+
+.memoCard {
+  background-color: #fefce8;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 24px;
+  height: 311px;
+  overflow: hidden;
+  position: relative;
+  width: 589px;
+}
+
+.memoCardDefault {
+  background-image: url("/assets/figma-image/ce92437f4be727a57e7a4c45c4040b03b902e9a1.svg");
+}
+
+.memoCardActive {
+  background-image: url("/assets/figma-image/149546af5ef3ddf25ed9be13f37f95f4639c913c.svg");
+}
+
+.memoTitle {
+  color: var(--amber-800);
+  font-size: 16px;
+  font-weight: var(--font-weight-extrabold);
+  line-height: normal;
+  margin-top: 24px;
+  text-align: center;
+}
+
+.memoBody {
+  color: var(--slate-800);
+  font-size: 16px;
+  font-weight: var(--font-weight-regular);
+  line-height: normal;
+  margin: 16px 16px 0;
+  text-align: center;
+}
+
+.memoBodyDefault {
+  align-items: center;
+  display: flex;
+  height: 229px;
+  justify-content: center;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.memoBodyActive {
+  height: 229px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.memoBodyActive::-webkit-scrollbar {
+  width: 4px;
+}
+
+.memoBodyActive::-webkit-scrollbar-thumb {
+  background: #fde68a;
+  border-radius: 3px;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  grid-column: 2;
+  justify-self: end;
+  margin-top: 24px;
+}
+
+.message {
+  color: var(--slate-800);
+  font-size: 14px;
+  grid-column: 1 / span 2;
+  margin-top: 12px;
+  text-align: center;
+}
+
+@media (max-width: 1199px) {
+  .section {
+    max-width: 744px;
+    padding: 24px 24px 64px;
+  }
+
+  .checkItem {
+    width: 696px;
+  }
+
+  .content {
+    column-gap: 0;
+    grid-template-columns: 1fr;
+    margin-top: 24px;
+    padding: 0;
+    row-gap: 24px;
+  }
+
+  .mediaCard {
+    width: 696px;
+  }
+
+  .memoCard {
+    background-image: url("/assets/figma-image/a46d980499100628fd381a314a8b373772ba278c.svg");
+    width: 696px;
+  }
+
+  .actions {
+    gap: 8px;
+    grid-column: 1;
+    justify-self: center;
+    margin-top: 0;
+  }
+
+  .message {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 767px) {
+  .section {
+    max-width: 375px;
+    padding: 16px 16px 64px;
+  }
+
+  .checkItem {
+    width: 343px;
+  }
+
+  .mediaCard {
+    width: 343px;
+  }
+
+  .memoCard {
+    background-image: url("/assets/figma-image/a1d9635fb80d191d3523c90d878c41ea38e190ea.svg");
+    width: 343px;
+  }
+
+  .memoBody {
+    width: 311px;
+  }
+
+  .actions {
+    justify-content: space-between;
+    justify-self: stretch;
+  }
+}

@@ -1,0 +1,63 @@
+.root {
+  border-bottom: 1px solid var(--slate-200);
+  height: 60px;
+  overflow: hidden;
+  position: relative;
+}
+
+.inner {
+  align-items: center;
+  background: #ffffff;
+  display: flex;
+  height: 100%;
+  position: relative;
+  width: 100%;
+}
+
+.logoLarge {
+  left: 360px;
+  position: absolute;
+  top: 10px;
+}
+
+.logoMedium {
+  left: 24px;
+  position: absolute;
+  top: 10px;
+}
+
+.logoSmall {
+  left: 16px;
+  position: absolute;
+  top: 10px;
+}
+
+.autoLarge,
+.autoMedium,
+.autoSmall {
+  display: none;
+}
+
+.fixedLarge,
+.fixedMedium,
+.fixedSmall {
+  display: block;
+}
+
+@media (min-width: 1200px) {
+  .autoLarge {
+    display: block;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .autoMedium {
+    display: block;
+  }
+}
+
+@media (max-width: 767px) {
+  .autoSmall {
+    display: block;
+  }
+}

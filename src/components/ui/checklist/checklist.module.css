@@ -1,0 +1,111 @@
+.itemButton,
+.detailButton {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: var(--font-family-base);
+  outline: none;
+  padding: 0;
+  position: relative;
+  text-align: left;
+  width: 100%;
+}
+
+.itemButton {
+  height: 50px;
+  width: 100%;
+}
+
+.detailButton {
+  height: 64px;
+  width: 100%;
+}
+
+.itemFace,
+.detailFace {
+  border: 2px solid var(--slate-900);
+  border-radius: 27px;
+  inset: 0;
+  position: absolute;
+}
+
+.detailFace {
+  border-radius: 24px;
+}
+
+.itemButton[data-checked="false"] .itemFace {
+  background: #ffffff;
+}
+
+.itemButton[data-checked="true"] .itemFace {
+  background: #ede9fe;
+}
+
+.detailButton[data-checked="false"] .detailFace {
+  background: #ffffff;
+}
+
+.detailButton[data-checked="true"] .detailFace {
+  background: #ddd6fe;
+}
+
+.itemContent,
+.detailContent {
+  align-items: center;
+  display: inline-flex;
+  gap: 16px;
+  left: 12px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.detailContent {
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.checkIcon {
+  display: block;
+  flex-shrink: 0;
+}
+
+.itemLabel {
+  color: var(--slate-800);
+  font-size: 16px;
+  font-weight: var(--font-weight-regular);
+  line-height: normal;
+}
+
+.itemLabelLink {
+  cursor: pointer;
+}
+
+.itemLabelLink:hover {
+  text-decoration: underline;
+}
+
+.itemButton[data-checked="true"] .itemLabel {
+  text-decoration: line-through;
+}
+
+.detailLabel {
+  color: var(--slate-900);
+  font-size: 20px;
+  font-weight: var(--font-weight-bold);
+  line-height: normal;
+  text-decoration: underline;
+}
+
+.itemButton:focus-visible,
+.detailButton:focus-visible {
+  border-radius: 28px;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--violet-600) 45%, white 55%);
+}
+
+.itemButton:disabled,
+.detailButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}

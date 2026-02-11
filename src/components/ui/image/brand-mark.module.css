@@ -1,0 +1,54 @@
+.brandLarge,
+.brandSmall {
+  align-items: center;
+  display: inline-flex;
+  position: relative;
+}
+
+.brandLarge {
+  height: 40px;
+  width: 151px;
+}
+
+.brandSmall {
+  height: 40px;
+  width: 71px;
+}
+
+.shapeLarge,
+.shapeSmall {
+  display: block;
+  position: absolute;
+}
+
+.shapeLarge {
+  height: 18px;
+  left: 11px;
+  top: 11px;
+  width: 43px;
+}
+
+.shapeSmall {
+  height: 18px;
+  left: 14px;
+  top: 10px;
+  width: 43px;
+}
+
+.textWrap {
+  display: block;
+  height: 24px;
+  left: 68px;
+  position: absolute;
+  top: 8px;
+  width: 75px;
+}
+
+.tail {
+  display: block;
+  height: 22px;
+  left: 137px;
+  position: absolute;
+  top: 10px;
+  width: 7px;
+}
