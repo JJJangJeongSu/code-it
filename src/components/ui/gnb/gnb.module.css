@@ -32,6 +32,10 @@
   top: 10px;
 }
 
+.logoLink {
+  display: inline-flex;
+}
+
 .autoLarge,
 .autoMedium,
 .autoSmall {

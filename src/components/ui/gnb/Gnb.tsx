@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { BrandMark } from "@/components/ui/image";
 import { GNB_WIDTH } from "./gnb.tokens";
 import type { GnbProps, GnbSize } from "./gnb.types";
@@ -7,15 +8,21 @@ function Variant({ size, className }: { size: GnbSize; className?: string }) {
   const logo =
     size === "large" ? (
       <span className={styles.logoLarge}>
-        <BrandMark size="large" />
+        <Link href="/" aria-label="홈으로 이동" className={styles.logoLink}>
+          <BrandMark size="large" />
+        </Link>
       </span>
     ) : size === "medium" ? (
       <span className={styles.logoMedium}>
-        <BrandMark size="large" />
+        <Link href="/" aria-label="홈으로 이동" className={styles.logoLink}>
+          <BrandMark size="large" />
+        </Link>
       </span>
     ) : (
       <span className={styles.logoSmall}>
-        <BrandMark size="small" />
+        <Link href="/" aria-label="홈으로 이동" className={styles.logoLink}>
+          <BrandMark size="small" />
+        </Link>
       </span>
     );
 
