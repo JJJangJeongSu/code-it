@@ -1,5 +1,4 @@
-/* eslint-disable @next/next/no-img-element */
-import type { CSSProperties } from "react";
+﻿import type { CSSProperties } from "react";
 
 type ButtonIconKind = "plus" | "check" | "x" | "edit";
 type ButtonIconSize = "md" | "lg";
@@ -11,37 +10,54 @@ type ButtonIconProps = {
   className?: string;
 };
 
-const PLUS_DARK = "http://localhost:3845/assets/e9b1cad74430a10410df30b4eea56cf6d47e2316.svg";
-const PLUS_LIGHT = "http://localhost:3845/assets/84edd48a62fd369d13c2d1022324b5552da477bd.svg";
-const PLUS_ICON_BUTTON = "http://localhost:3845/assets/a1547cd72af20e4e6e3244826bc67d5ba3b07680.svg";
-const CHECK = "http://localhost:3845/assets/86872e39d9060261ca643dbc39795786d1632910.svg";
-const X_1 = "http://localhost:3845/assets/4ec45244eab83f8b0853f60da7d802be077f359b.svg";
-const X_2 = "http://localhost:3845/assets/bf7745447518de2455d52638e1e41ca83d6493bd.svg";
-const EDIT = "http://localhost:3845/assets/49eb580ec5ece9077820ac5dbe52b2b0967fda24.svg";
-
-function resolvePlusAsset(size: ButtonIconSize, color: string) {
-  if (size === "lg") {
-    return PLUS_ICON_BUTTON;
-  }
-
-  return color === "#ffffff" ? PLUS_LIGHT : PLUS_DARK;
+function PlusIcon({ size }: { size: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 5V19" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" />
+      <path d="M5 12H19" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" />
+    </svg>
+  );
 }
 
-export function ButtonIcon({
-  kind,
-  color,
-  size = "md",
-  className,
-}: ButtonIconProps) {
-  const iconSize = size === "lg" ? 24 : 16;
+function CheckIcon() {
+  return (
+    <svg width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+      <path d="M1 4L4.4 7L11 1" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+function XIcon() {
+  return (
+    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+      <path d="M2 2L10 10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+      <path d="M10 2L2 10" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+function EditIcon({ size }: { size: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M4 16.5V20H7.5L18.1 9.4L14.6 5.9L4 16.5Z"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinejoin="round"
+      />
+      <path d="M13.8 6.7L17.3 10.2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+export function ButtonIcon({ kind, color, size = "md", className }: ButtonIconProps) {
+  const iconSize = size === "lg" ? 18 : 12;
   const style = { color } as CSSProperties;
 
   if (kind === "x") {
     return (
       <span className={className} style={style} aria-hidden="true">
-        <span style={{ display: "none" }}>{color}</span>
-        <img src={X_1} alt="" width={8} height={8} />
-        <img src={X_2} alt="" width={8} height={8} />
+        <XIcon />
       </span>
     );
   }
@@ -49,8 +65,7 @@ export function ButtonIcon({
   if (kind === "edit") {
     return (
       <span className={className} style={style} aria-hidden="true">
-        <span style={{ display: "none" }}>{color}</span>
-        <img src={EDIT} alt="" width={iconSize} height={iconSize} />
+        <EditIcon size={size === "lg" ? 24 : 16} />
       </span>
     );
   }
@@ -58,21 +73,14 @@ export function ButtonIcon({
   if (kind === "check") {
     return (
       <span className={className} style={style} aria-hidden="true">
-        <span style={{ display: "none" }}>{color}</span>
-        <img src={CHECK} alt="" width={12} height={8} />
+        <CheckIcon />
       </span>
     );
   }
 
   return (
     <span className={className} style={style} aria-hidden="true">
-      <span style={{ display: "none" }}>{color}</span>
-      <img
-        src={resolvePlusAsset(size, color)}
-        alt=""
-        width={size === "lg" ? 18 : 12}
-        height={size === "lg" ? 18 : 12}
-      />
+      <PlusIcon size={iconSize} />
     </span>
   );
 }
